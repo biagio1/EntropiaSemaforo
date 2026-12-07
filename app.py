@@ -255,6 +255,3 @@ with tab3:
         {"Mineral": "Xenthium", "Best Ores (Minerals/m³)": "Qorenine (0.85/m³), Velexspar (0.34/m³), Qorulite (0.22/m³)", "Role": "Rarest mineral, needed for the most advanced equipment"},
     ])
     st.dataframe(df_minerals, use_container_width=True, hide_index=True)
-
-
-
